@@ -1,62 +1,27 @@
-# 💫 About Me:
-🔭 I’m currently Learning Go🌱💬<br>
-
-
-## 🌐 Socials:
-<p align="center">
-  <a href="https://linkedin.com/in/ratn">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://twitter.com/ratn_7">
-    <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white" alt="Twitter">
-  </a>
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="readme/card-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="readme/card-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="readme/card-dark.svg">
+  <img src="readme/card-light.svg" width="100%" alt="Ratn Govindam, Associate Software Engineer. Focus: backends, AI and developer tools. Java, Go, TypeScript, Python, Spring Boot, Kafka, PostgreSQL, MCP, RAG, AWS Bedrock, Flutter, React Native, Docker, Jenkins and Playwright.">
+</picture>
 </p>
 
-# 💻 Tech Stack:
-<p align="center">
-  <img src="https://img.icons8.com/?size=96&id=44442&format=png" alt="Go" height="30" width="30">
-  <img src="https://img.icons8.com/?size=256&id=7I3BjCqe9rjG&format=png" alt="Flutter" height="30" width="30">
-  <img src="https://img.icons8.com/?size=256&id=40669&format=png" alt="C++" height="30" width="30">
-  <img src="https://img.icons8.com/?size=256&id=13679&format=png" alt="Java" height="30" width="30">
-  <img src="https://img.icons8.com/?size=256&id=13441&format=png" alt="Python" height="30" width="30">
-  <img src="https://img.icons8.com/?size=256&id=7AFcZ2zirX6Y&format=png" alt="Dart" height="30" width="30">
-  <img src="https://img.icons8.com/?size=256&id=qGUfLiYi1bRN&format=png" alt="SQL" height="30" width="30">
-  <img src="https://img.icons8.com/?size=256&id=87330&format=png" alt="Firebase" height="30" width="30">
-  <img src="https://img.icons8.com/?size=48&id=20909&format=png" alt="HTML" height="30" width="30">
-  <img src="https://img.icons8.com/?size=256&id=9MJf0ngDwS8z&format=png" alt="Bash" height="30" width="30">
+I look for the slow, repeated part of people's work and build the tool that removes it.
+
+**[ratn.fyi](https://ratn.fyi)** · **[LinkedIn](https://www.linkedin.com/in/ratn/)** · **[Twitter](https://twitter.com/ratn_7)** · **[Lucent](https://lucent.ratn.fyi)**
+
+## What I've built
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="readme/names-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="readme/names-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="readme/names-dark.svg">
+  <img src="readme/names-light.svg" width="100%" alt="Chip Dwagger controls real casino tables from anywhere; 200+ people use it in India, Brazil, Macau and beyond. Timetable is one plan for courses, teachers and rooms, for 8,000+ students and faculty; I built the Flutter app. Invory shows what is in stock and where. Lucent opens any file, offline. Knowledge teaches AI agents a company's code and documents, with 75+ users. App Check finds banned apps on a device, tested by 250+ soldiers of the Indian Army.">
+</picture>
 </p>
 
-# 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RG-7&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats">
-  <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RG-7&theme=dark&hide_border=false" alt="GitHub Streak">
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RG-7&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages">
-  <br/>
-</p>
+I also cut a screen's loading time from 3–5 seconds to under 1, and built agent workflows that help a team turn written test cases into automated ones.
 
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RG-7&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies">
-</p>
-
-### ✍️ Random Dev Quote
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote">
-</p>
-
-### 🔝 Top Contributed Repo
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=RG-7&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repo">
-</p>
-
-### 😂 Random Dev Meme
-<p align="center">
-  <img src='https://randommeme-five.vercel.app/' style="height: 400px;" alt="Random Dev Meme">
-</p>
-
----
-[![](https://visitcount.itsvg.in/api?id=RG-7&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Code you can read:** [ratn.fyi](https://github.com/RG-7/ratn.fyi), a website with a different look every day · [To Be Done](https://github.com/RG-7/tbd), to-do and shopping lists · [timetable app](https://github.com/RG-7/stms) and [backend](https://github.com/RG-7/m-backend)
